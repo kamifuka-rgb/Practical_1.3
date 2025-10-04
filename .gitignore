@@ -1,0 +1,17 @@
+# System
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Build / artifacts
+/build/
+dist/
+*.o
+*.exe
+
+# Visual Studio
+.vs/
